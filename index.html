@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>南岸村 · 武水河畔的红色热土</title>
+<meta name="description" content="南岸村坐落于武水河汾市段南岸，红色底蕴深厚、振兴动能强劲。湘南革命热土，临武革命摇篮。">
+<meta name="theme-color" content="#5E1613">
+<meta property="og:title" content="南岸村 · 武水河畔的红色热土">
+<meta property="og:description" content="湘南革命热土，临武革命摇篮。走进南岸，看见红色底蕴与乡村振兴。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%239A2A22'/%3E%3Crect x='8' y='8' width='84' height='84' fill='none' stroke='%23C6A15B' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --red:#9A2A22;
+    --red-deep:#5E1613;
+    --red-ink:#3E0F0C;
+    --gold:#C6A15B;
+    --gold-soft:rgba(198,161,91,.45);
+    --paper:#F5F0E6;
+    --paper-2:#EFE7D8;
+    --card:#FCF9F2;
+    --ink:#221F1A;
+    --muted:#6B6357;
+    --line:rgba(34,31,26,.12);
+    --font-serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+    --font-sans:"PingFang SC","HarmonyOS Sans SC","MiSans","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--font-sans);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+  .serif{font-family:var(--font-serif)}
+
+  /* ---------- 导航 ---------- */
+  .nav{
+    position:fixed;inset:0 0 auto 0;z-index:60;
+    padding:22px 0;color:var(--paper);
+    transition:background .4s ease,color .4s ease,padding .4s ease,box-shadow .4s ease;
+  }
+  .nav.scrolled{
+    padding:12px 0;
+    color:var(--ink);
+    background:rgba(245,240,230,.92);
+    -webkit-backdrop-filter:blur(14px);
+    backdrop-filter:blur(14px);
+    box-shadow:0 1px 0 var(--line);
+  }
+  .nav .container{display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+  .brand strong{
+    font-family:var(--font-serif);font-size:20px;font-weight:700;
+    letter-spacing:.22em;white-space:nowrap;
+  }
+  .brand small{
+    font-size:10px;letter-spacing:.32em;opacity:.6;white-space:nowrap;
+  }
+  .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
+  .nav-links a{
+    text-decoration:none;font-size:13px;letter-spacing:.18em;opacity:.85;
+    padding:6px 0;position:relative;transition:opacity .3s;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;
+    background:var(--gold);transition:right .35s ease;
+  }
+  .nav-links a:hover{opacity:1}
+  .nav-links a:hover::after{right:0}
+  .menu-btn{
+    display:none;width:42px;height:42px;border:1px solid currentColor;background:transparent;
+    color:inherit;cursor:pointer;border-radius:2px;
+  }
+  .menu-btn span{display:block;width:18px;height:1px;background:currentColor;margin:4px auto}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;min-height:100svh;min-height:100vh;
+    display:flex;align-items:center;
+    padding:140px 0 110px;overflow:hidden;
+    color:var(--paper);
+    background:
+      radial-gradient(120% 90% at 85% 10%,rgba(198,161,91,.16),transparent 55%),
+      linear-gradient(145deg,#4c1512 0%,#33100d 55%,#1e1411 100%);
+  }
+  .hero-img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    filter:saturate(.92) contrast(1.02);
+  }
+  .hero-veil{
+    position:absolute;inset:0;
+    background:
+      linear-gradient(180deg,rgba(16,10,8,.42) 0%,rgba(16,10,8,.5) 45%,rgba(16,10,8,.92) 100%),
+      linear-gradient(90deg,rgba(20,10,8,.8) 0%,rgba(20,10,8,.25) 55%,rgba(20,10,8,.1) 100%);
+  }
+  .hero-landscape{
+    position:absolute;left:0;right:0;bottom:0;height:34vh;opacity:.5;
+    pointer-events:none;
+  }
+  .hero-landscape svg{width:100%;height:100%}
+  .hero-inner{position:relative;z-index:2}
+  .hero-eyebrow{
+    display:flex;align-items:center;gap:16px;
+    font-size:12px;letter-spacing:.34em;color:var(--gold);
+  }
+  .hero-eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
+  .hero h1{
+    font-family:var(--font-serif);font-weight:700;
+    font-size:clamp(64px,11.5vw,136px);
+    line-height:1.02;letter-spacing:.1em;
+    margin:22px 0 18px;color:#FAF6EC;
+    text-shadow:0 2px 40px rgba(0,0,0,.35);
+  }
+  .hero-sub{
+    font-family:var(--font-serif);
+    font-size:clamp(19px,2.6vw,29px);
+    letter-spacing:.4em;color:#E8D9B9;font-weight:400;
+  }
+  .hero-desc{
+    margin-top:20px;font-size:14px;letter-spacing:.2em;
+    color:rgba(245,240,230,.7);line-height:2.1;
+  }
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:8px 22px;
+    margin-top:38px;font-size:12px;letter-spacing:.2em;
+    color:rgba(245,240,230,.62);
+  }
+  .hero-meta span{display:flex;align-items:center;gap:8px}
+  .hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold)}
+  .hero-cta{
+    display:inline-flex;align-items:center;gap:14px;
+    margin-top:46px;padding:15px 34px;
+    border:1px solid rgba(198,161,91,.65);
+    color:#EAD9B4;text-decoration:none;
+    font-size:13px;letter-spacing:.32em;
+    transition:background .35s ease,color .35s ease,border-color .35s ease;
+  }
+  .hero-cta span{transition:transform .35s ease}
+  .hero-cta:hover{background:var(--gold);border-color:var(--gold);color:#2a130f}
+  .hero-cta:hover span{transform:translateX(6px)}
+  .hero-seal{
+    position:absolute;right:6%;top:50%;transform:translateY(-50%);
+    z-index:2;writing-mode:vertical-rl;
+    font-family:var(--font-serif);font-size:15px;letter-spacing:.55em;
+    color:rgba(232,217,185,.6);
+    border:1px solid rgba(198,161,91,.3);
+    padding:26px 11px;
+    display:flex;align-items:center;gap:26px;
+  }
+  .hero-seal i{
+    display:block;width:1px;height:44px;background:rgba(198,161,91,.4);
+  }
+  .hero-scroll{
+    position:absolute;left:50%;bottom:26px;transform:translateX(-50%);
+    z-index:2;font-size:10px;letter-spacing:.42em;
+    color:rgba(245,240,230,.45);writing-mode:vertical-rl;
+  }
+  .hero-scroll::after{
+    content:"";display:block;width:1px;height:46px;margin:12px auto 0;
+    background:linear-gradient(180deg,var(--gold),transparent);
+    animation:scrollLine 2.4s ease-in-out infinite;
+  }
+  @keyframes scrollLine{
+    0%{transform:scaleY(.2);transform-origin:top;opacity:.2}
+    50%{transform:scaleY(1);opacity:1}
+    100%{transform:scaleY(.2);transform-origin:bottom;opacity:.2}
+  }
+
+  /* ---------- 通用区块 ---------- */
+  .section{padding:118px 0}
+  section{scroll-margin-top:84px}
+  .sec-head{
+    display:flex;align-items:flex-end;gap:24px;margin-bottom:58px;
+  }
+  .sec-no{
+    font-family:var(--font-serif);font-size:14px;letter-spacing:.18em;
+    color:var(--red);padding-bottom:6px;border-bottom:1px solid var(--gold);
+    white-space:nowrap;
+  }
+  .sec-kicker{
+    font-size:10px;letter-spacing:.4em;color:var(--muted);text-transform:uppercase;
+  }
+  .sec-head h2{
+    font-family:var(--font-serif);font-weight:700;
+    font-size:clamp(30px,4vw,44px);letter-spacing:.18em;
+    line-height:1.2;margin-top:8px;
+  }
+
+  /* ---------- 概览 ---------- */
+  .overview-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:76px;align-items:start}
+  .lead{
+    font-family:var(--font-serif);
+    font-size:clamp(17px,1.55vw,20px);
+    line-height:2.15;color:#3b352c;
+    position:relative;padding-top:30px;
+  }
+  .lead::before{
+    content:"";position:absolute;top:0;left:0;width:44px;height:2px;background:var(--red);
+  }
+  .lead em{font-style:normal;color:var(--red);font-weight:600}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    border:1px solid rgba(198,161,91,.35);
+    background:rgba(198,161,91,.35);gap:1px;
+  }
+  .stat{background:var(--paper);padding:26px 20px 24px}
+  .stat b{
+    display:block;font-family:var(--font-serif);font-weight:700;
+    font-size:clamp(28px,2.6vw,36px);line-height:1.1;color:var(--red);
+    font-variant-numeric:tabular-nums;letter-spacing:.02em;
+  }
+  .stat b small{font-size:12px;font-weight:400;color:var(--muted);letter-spacing:.08em;margin-left:4px}
+  .stat span{
+    display:block;margin-top:8px;font-size:12px;letter-spacing:.16em;color:var(--muted);
+  }
+
+  /* ---------- 红色记忆 ---------- */
+  .memory{
+    background:
+      radial-gradient(90% 70% at 100% 0%,rgba(198,161,91,.12),transparent 55%),
+      linear-gradient(135deg,var(--red-deep) 0%,var(--red-ink) 100%);
+    color:var(--paper);position:relative;overflow:hidden;
+  }
+  .memory::before{
+    content:"红";
+    position:absolute;right:-4%;top:-8%;
+    font-family:var(--font-serif);font-size:clamp(240px,38vw,520px);
+    line-height:1;color:rgba(245,240,230,.035);pointer-events:none;
+  }
+  .memory .sec-no{color:var(--gold);border-color:rgba(198,161,91,.5)}
+  .memory .sec-kicker{color:rgba(245,240,230,.5)}
+  .memory .sec-head h2{color:#FAF5E9}
+  .memory-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;position:relative;z-index:1}
+  .memory h3{
+    font-family:var(--font-serif);font-size:clamp(22px,2.4vw,28px);
+    letter-spacing:.12em;font-weight:600;color:#F4E8D0;margin-bottom:20px;
+  }
+  .memory p{color:rgba(245,240,230,.76);font-size:15px;line-height:2.05}
+  .memory-points{list-style:none;margin-top:32px;display:grid;gap:16px}
+  .memory-points li{
+    border-left:2px solid var(--gold);padding-left:18px;
+  }
+  .memory-points b{
+    display:block;font-family:var(--font-serif);font-size:16px;font-weight:600;
+    letter-spacing:.1em;color:#F0E4CC;
+  }
+  .memory-points span{font-size:12px;letter-spacing:.16em;color:rgba(245,240,230,.5)}
+  .memory-quote{
+    margin-top:38px;padding:24px 26px;
+    border:1px solid rgba(198,161,91,.3);
+    background:rgba(0,0,0,.14);
+    font-size:13.5px;line-height:2.05;color:rgba(245,240,230,.8);
+    position:relative;
+  }
+  .memory-quote strong{
+    display:block;font-family:var(--font-serif);font-size:18px;letter-spacing:.12em;
+    color:var(--gold);margin-bottom:8px;font-weight:600;
+  }
+  .memory-figure{position:relative}
+  .memory-figure .frame{
+    position:relative;padding:14px;
+    border:1px solid rgba(198,161,91,.35);
+  }
+  .memory-figure .frame::before{
+    content:"";position:absolute;inset:-14px 14px 14px -14px;
+    border:1px solid rgba(198,161,91,.18);pointer-events:none;
+  }
+  .media{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#6a4a3d 0%,#3a2721 60%,#251a16 100%);
+  }
+  .media img{width:100%;height:100%;object-fit:cover;display:block}
+  .memory-figure .media{aspect-ratio:4/3}
+  .memory-figure figcaption{
+    margin-top:14px;font-size:11px;letter-spacing:.24em;color:rgba(245,240,230,.45);
+    display:flex;justify-content:space-between;gap:16px;
+  }
+
+  /* ---------- 荣誉 ---------- */
+  .honors-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .honor{
+    background:var(--card);border:1px solid rgba(157,42,34,.14);
+    padding:32px 26px 30px;position:relative;
+    transition:transform .4s ease,box-shadow .4s ease,border-color .4s ease;
+  }
+  .honor::before{
+    content:"";position:absolute;top:0;left:26px;width:34px;height:2px;background:var(--gold);
+  }
+  .honor:hover{transform:translateY(-5px);box-shadow:0 18px 40px -24px rgba(62,15,12,.45);border-color:rgba(157,42,34,.28)}
+  .honor .level{
+    font-size:10px;letter-spacing:.34em;color:var(--red);
+  }
+  .honor h3{
+    font-family:var(--font-serif);font-size:19px;font-weight:600;
+    letter-spacing:.1em;line-height:1.6;margin-top:12px;color:#2b2620;
+  }
+
+  /* ---------- 振兴实践 ---------- */
+  .practices{background:var(--paper-2)}
+  .practices-intro{
+    max-width:760px;color:var(--muted);font-size:15px;line-height:2.05;margin-bottom:52px;
+  }
+  .practices-intro em{font-style:normal;color:var(--red)}
+  .practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .practice{
+    background:var(--card);padding:36px 34px;
+    display:grid;grid-template-columns:auto 1fr;gap:22px;
+    border-bottom:1px solid rgba(198,161,91,.35);
+    transition:transform .4s ease,box-shadow .4s ease;
+  }
+  .practice:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(62,15,12,.5)}
+  .practice .num{
+    font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1;
+    color:rgba(157,42,34,.2);letter-spacing:.02em;
+  }
+  .practice h3{
+    font-family:var(--font-serif);font-size:20px;font-weight:600;letter-spacing:.08em;
+    margin-bottom:12px;color:#2b2620;
+  }
+  .practice h3 small{
+    display:block;margin-top:4px;font-family:var(--font-sans);
+    font-size:11px;font-weight:400;letter-spacing:.28em;color:var(--gold);
+  }
+  .practice p{font-size:14px;line-height:1.95;color:#5c5448}
+  .practice.wide{grid-column:1 / -1}
+
+  /* ---------- 影像 ---------- */
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .shot{position:relative}
+  .shot .media{aspect-ratio:16/10;background:linear-gradient(135deg,#6a4a3d 0%,#3a2721 60%,#251a16 100%)}
+  .shot .media img{transition:transform 1s cubic-bezier(.22,1,.36,1)}
+  .shot:hover .media img{transform:scale(1.04)}
+  .shot figcaption{
+    display:flex;justify-content:space-between;align-items:baseline;gap:18px;
+    margin-top:14px;
+  }
+  .shot figcaption b{
+    font-family:var(--font-serif);font-weight:600;font-size:15px;letter-spacing:.12em;
+  }
+  .shot figcaption span{font-size:11px;letter-spacing:.2em;color:var(--muted)}
+
+  /* ---------- 页脚 ---------- */
+  footer{
+    background:#1F1A15;color:rgba(245,240,230,.58);
+    padding:76px 0 34px;
+  }
+  .footer-main{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+  .footer-brand strong{
+    display:block;font-family:var(--font-serif);font-size:26px;font-weight:600;
+    letter-spacing:.28em;color:#F4EBD8;
+  }
+  .footer-brand p{margin-top:14px;font-size:12px;letter-spacing:.3em;color:rgba(198,161,91,.7)}
+  .footer-info{text-align:right;font-size:13px;line-height:2.1;letter-spacing:.08em}
+  .footer-info b{display:block;font-weight:500;color:rgba(245,240,230,.85);font-size:14px}
+  .footer-bottom{
+    margin-top:52px;padding-top:22px;border-top:1px solid rgba(245,240,230,.1);
+    display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+    font-size:11px;letter-spacing:.14em;color:rgba(245,240,230,.35);
+  }
+  .to-top{
+    position:fixed;right:22px;bottom:22px;z-index:50;
+    width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--gold-soft);
+    background:rgba(245,240,230,.94);color:var(--red);
+    font-size:16px;cursor:pointer;
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .35s,visibility .35s,transform .35s;
+    box-shadow:0 10px 26px -14px rgba(0,0,0,.5);
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top:hover{background:var(--gold);color:#2a130f;border-color:var(--gold)}
+
+  /* ---------- 动效 ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .stats .stat:nth-child(2){transition-delay:.06s}
+  .honors-grid .honor:nth-child(2){transition-delay:.08s}
+  .honors-grid .honor:nth-child(3){transition-delay:.16s}
+  .honors-grid .honor:nth-child(4){transition-delay:.24s}
+  .practice-grid .practice:nth-child(2){transition-delay:.08s}
+  .practice-grid .practice:nth-child(3){transition-delay:.14s}
+  .practice-grid .practice:nth-child(4){transition-delay:.2s}
+  .practice-grid .practice:nth-child(5){transition-delay:.26s}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-seal{display:none}
+    .overview-grid{grid-template-columns:1fr;gap:52px}
+    .memory-grid{grid-template-columns:1fr;gap:48px}
+    .honors-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:780px){
+    .nav-links{
+      position:fixed;top:76px;right:18px;left:18px;
+      flex-direction:column;align-items:flex-start;gap:0;
+      background:rgba(250,246,238,.98);color:var(--ink);
+      border:1px solid var(--line);box-shadow:0 24px 60px -30px rgba(0,0,0,.5);
+      padding:8px 24px;display:none;
+    }
+    .nav-links a{display:block;width:100%;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+    .nav-links li:last-child a{border-bottom:none}
+    .nav.open .nav-links{display:flex}
+    .menu-btn{display:block}
+    .nav.open .menu-btn{border-color:var(--ink)}
+    .brand small{display:none}
+    .section{padding:84px 0}
+    .sec-head{gap:16px;margin-bottom:42px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .hero{padding-top:120px}
+    .hero-desc{font-size:13px;line-height:2.2}
+    .practice-grid{grid-template-columns:1fr}
+    .practice.wide{grid-column:auto}
+    .gallery-grid{grid-template-columns:1fr}
+    .footer-info{text-align:left}
+    .footer-main{gap:34px}
+  }
+  @media (max-width:480px){
+    .honors-grid{grid-template-columns:1fr}
+    .hero-meta{gap:6px 16px}
+    .practice{padding:28px 24px}
+    .memory-quote{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a class="brand" href="#top">
+      <strong>南岸村</strong>
+      <small>NAN'AN VILLAGE</small>
+    </a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">村庄概览</a></li>
+        <li><a href="#memory">红色记忆</a></li>
+        <li><a href="#honors">荣誉</a></li>
+        <li><a href="#practices">振兴实践</a></li>
+        <li><a href="#gallery">影像南岸</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <img class="hero-img" src="assets/img/hero.jpg" alt="南岸村鸟瞰" onerror="this.remove()">
+    <div class="hero-veil"></div>
+    <div class="hero-landscape" aria-hidden="true">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path d="M0,250 C180,210 260,268 420,246 C600,220 690,150 880,186 C1050,218 1180,150 1440,196 L1440,320 L0,320 Z" fill="rgba(18,10,8,.35)"/>
+        <path d="M0,286 C220,258 380,300 560,282 C760,262 900,226 1080,252 C1240,275 1340,246 1440,258 L1440,320 L0,320 Z" fill="rgba(12,7,6,.5)"/>
+      </svg>
+    </div>
+
+    <div class="hero-inner container">
+      <p class="hero-eyebrow">湖南省郴州市临武县 · 汾市镇</p>
+      <h1>南岸村</h1>
+      <p class="hero-sub">武水河畔的红色热土</p>
+      <p class="hero-desc">湘南革命热土 · 临武革命摇篮<br>因水得名，向绿而生</p>
+      <div class="hero-meta">
+        <span>村域 4.78 平方公里</span>
+        <span>8 个自然村</span>
+        <span>651 户 · 2168 人</span>
+      </div>
+      <a class="hero-cta" href="#overview">走进南岸 <span>→</span></a>
+    </div>
+
+    <div class="hero-seal" aria-hidden="true">
+      <span>红色铸魂</span><i></i><span>绿色发展</span>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">向下浏览</div>
+  </section>
+
+  <!-- 01 村庄概览 -->
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-no">01</span>
+        <div>
+          <p class="sec-kicker">Village Overview</p>
+          <h2>村庄概览</h2>
+        </div>
+      </div>
+
+      <div class="overview-grid">
+        <p class="lead reveal">
+          南岸村坐落于武水河汾市段南岸，因水得名，是一座<em>红色底蕴深厚、振兴动能强劲</em>的美丽乡村。
+          全村总面积 4.78 平方公里，辖 8 个自然村、16 个村民小组，共 651 户 2168 人。
+          2025 年村集体经济收入达 57.3 万元，先后获评省卫生村、市文明村、市基层治理创新典型、
+          县优秀基层党组织等多项荣誉。
+        </p>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <b><span data-count="4.78" data-decimals="2">4.78</span><small>km²</small></b>
+            <span>村域面积</span>
+          </div>
+          <div class="stat">
+            <b><span data-count="8">8</span><small>个</small></b>
+            <span>自然村</span>
+          </div>
+          <div class="stat">
+            <b><span data-count="16">16</span><small>个</small></b>
+            <span>村民小组</span>
+          </div>
+          <div class="stat">
+            <b><span data-count="651">651</span><small>户</small></b>
+            <span>村民家庭</span>
+          </div>
+          <div class="stat">
+            <b><span data-count="2168">2168</span><small>人</small></b>
+            <span>全村人口</span>
+          </div>
+          <div class="stat">
+            <b><span data-count="57.3" data-decimals="1">57.3</span><small>万元</small></b>
+            <span>2025 年集体经济</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 红色记忆 -->
+  <section class="section memory" id="memory">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-no">02</span>
+        <div>
+          <p class="sec-kicker">Red Memory</p>
+          <h2>红色记忆</h2>
+        </div>
+      </div>
+
+      <div class="memory-grid">
+        <div class="reveal">
+          <h3>湘南革命热土 · 临武革命摇篮</h3>
+          <p>
+            南岸村红色资源珍贵，下辖竹树脚自然村被誉为“湘南革命热土、临武革命摇篮”。
+            村内盘活三栋清末古建筑，建成 1500 平方米“一切工作到支部”专题展馆，
+            系统展示地方红色革命史，是郴州市重要的党史教育和红色研学基地。
+          </p>
+
+          <ul class="memory-points">
+            <li><b>革命先驱贺辉廷故里</b><span>竹树脚自然村</span></li>
+            <li><b>临蓝嘉三县起义指挥部旧址</b><span>红色革命历史见证地</span></li>
+            <li><b>萧克上将战斗生活地</b><span>红军足迹留存于此</span></li>
+          </ul>
+
+          <div class="memory-quote">
+            <strong>一切工作到支部</strong>
+            三栋清末古建筑焕新为 1500 平方米专题展馆，让红色历史可看、可感、可传承。
+          </div>
+        </div>
+
+        <figure class="memory-figure reveal">
+          <div class="frame">
+            <div class="media">
+              <img src="assets/img/bridge.jpg" alt="南岸村红色主题景观桥" loading="lazy" onerror="this.remove()">
+            </div>
+          </div>
+          <figcaption>
+            <span>红色主题景观桥</span>
+            <span>效果图</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 荣誉 -->
+  <section class="section" id="honors">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-no">03</span>
+        <div>
+          <p class="sec-kicker">Honors</p>
+          <h2>村庄荣誉</h2>
+        </div>
+      </div>
+
+      <div class="honors-grid">
+        <article class="honor reveal">
+          <p class="level">省级</p>
+          <h3>湖南省卫生村</h3>
+        </article>
+        <article class="honor reveal">
+          <p class="level">市级</p>
+          <h3>郴州市文明村</h3>
+        </article>
+        <article class="honor reveal">
+          <p class="level">市级</p>
+          <h3>基层治理创新典型</h3>
+        </article>
+        <article class="honor reveal">
+          <p class="level">县级</p>
+          <h3>优秀基层党组织</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 振兴实践 -->
+  <section class="section practices" id="practices">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-no">04</span>
+        <div>
+          <p class="sec-kicker">Revitalization</p>
+          <h2>振兴实践</h2>
+        </div>
+      </div>
+
+      <p class="practices-intro reveal">
+        自 2021 年以来，县委驻村工作队与村“两委”一道，坚持<em>“党建引领、红色铸魂、绿色发展”</em>工作思路，
+        在乡村振兴实践中形成了“强基固本、精准施策、产业赋能、文化铸魂、服务升级”的鲜明亮点。
+      </p>
+
+      <div class="practice-grid">
+        <article class="practice reveal">
+          <span class="num">01</span>
+          <div>
+            <h3>强基固本 · 筑牢红色堡垒<small>组织建设</small></h3>
+            <p>
+              通过“传帮带”培养村级后备干部、发展党员，党支部实现从“软弱涣散”到市、县级先进党支部的蜕变；
+              推行“三长制”，党员和村民代表入户走访，累计解决村民反馈问题 200 余个。
+            </p>
+          </div>
+        </article>
+
+        <article class="practice reveal">
+          <span class="num">02</span>
+          <div>
+            <h3>精准施策 · 筑牢振兴根基<small>民生帮扶</small></h3>
+            <p>
+              常态化开展防返贫监测，为监测户、脱贫户制定“一户一策”；连续五年筹资 20 万元举办暑期留守儿童托管班，
+              惠及留守儿童 500 余名；村教育基金会奖励资助学子 225 人次。
+            </p>
+          </div>
+        </article>
+
+        <article class="practice reveal">
+          <span class="num">03</span>
+          <div>
+            <h3>产业赋能 · 激活发展动能<small>集体经济</small></h3>
+            <p>
+              引进舜烨、福水等种植合作社，常态化为村民提供 300 多个就业岗位；建成 500 千瓦光伏发电项目，
+              推进高标准农田建设。村集体经济收入从 2020 年不足 2 万元攀升至 2025 年的 57.3 万元。
+            </p>
+          </div>
+        </article>
+
+        <article class="practice reveal">
+          <span class="num">04</span>
+          <div>
+            <h3>文化铸魂 · 涵养文明乡风<small>文化阵地</small></h3>
+            <p>
+              建成“一切工作到支部”红色展馆、湘赣红色法治风光带等文化阵地；修订《村规民约》推进移风易俗，
+              设立道德“红黑榜”，常态化开展志愿服务和“十佳”“最美”等评选活动。
+            </p>
+          </div>
+        </article>
+
+        <article class="practice wide reveal">
+          <span class="num">05</span>
+          <div>
+            <h3>服务升级 · 绘就宜居画卷<small>人居环境</small></h3>
+            <p>
+              推进党群服务中心“去柜化”和空间重构，将闲置村小改造为文化广场，实现办公区域最小化、服务空间最大化；
+              硬化通组路、产业路，拆除危旧房，新建“四小园”，实现村庄“路洁屋净灯亮”，持续提升村民幸福感。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 影像 -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-no">05</span>
+        <div>
+          <p class="sec-kicker">Gallery</p>
+          <h2>影像南岸</h2>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="shot reveal">
+          <div class="media">
+            <img src="assets/img/hero.jpg" alt="南岸村鸟瞰，古民居与荷塘相映" loading="lazy" onerror="this.remove()">
+          </div>
+          <figcaption>
+            <b>古村新貌</b>
+            <span>武水河畔 · 鸟瞰</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <div class="media">
+            <img src="assets/img/bridge.jpg" alt="横跨武水河的红色主题景观桥" loading="lazy" onerror="this.remove()">
+          </div>
+          <figcaption>
+            <b>红色纽带</b>
+            <span>武水河 · 景观桥</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <strong>南岸村</strong>
+        <p>红色铸魂 · 绿色发展</p>
+      </div>
+      <div class="footer-info">
+        <b>南岸村村民委员会</b>
+        湖南省郴州市临武县汾市镇<br>
+        武水河汾市段南岸
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 南岸村 · 本页内容依据《南岸村简介》整理</span>
+      <span>湘南革命热土 · 临武革命摇篮</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  var nav = document.getElementById('nav');
+  var toTop = document.getElementById('toTop');
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    nav.classList.toggle('scrolled', y > 40);
+    toTop.classList.toggle('show', y > 720);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '关闭菜单' : '打开菜单');
+  });
+  navLinks.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+  function animateCount(el) {
+    var target = parseFloat(el.getAttribute('data-count'));
+    var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    var duration = 1500;
+    var start = null;
+    if (reduce) { el.textContent = target.toFixed(decimals); return; }
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (target * eased).toFixed(decimals);
+      if (p < 1) requestAnimationFrame(step);
+      else el.textContent = target.toFixed(decimals);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var counters = document.querySelectorAll('[data-count]');
+  var co = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        animateCount(entry.target);
+        co.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(function (el) { co.observe(el); });
+})();
+</script>
+</body>
+</html>

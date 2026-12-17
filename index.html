@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>南岸村 · 武水河畔的红色热土</title>
-<meta name="description" content="南岸村坐落于武水河汾市段南岸，红色底蕴深厚、振兴动能强劲。湘南革命热土，临武革命摇篮。">
+<meta name="description" content="南岸村地处武水之南，湘南革命热土、临武革命摇篮。红色铸魂，绿色发展，六年驻村帮扶绘就和美南岸新画卷。">
 <meta name="theme-color" content="#5E1613">
 <meta property="og:title" content="南岸村 · 武水河畔的红色热土">
-<meta property="og:description" content="湘南革命热土，临武革命摇篮。走进南岸，看见红色底蕴与乡村振兴。">
+<meta property="og:description" content="红色铸魂、绿色发展——南岸村，湘南革命热土，临武革命摇篮。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%239A2A22'/%3E%3Crect x='8' y='8' width='84' height='84' fill='none' stroke='%23C6A15B' stroke-width='2'/%3E%3C/svg%3E">
 <style>
@@ -128,16 +128,24 @@
     margin-top:20px;font-size:14px;letter-spacing:.2em;
     color:rgba(245,240,230,.7);line-height:2.1;
   }
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    margin-top:30px;padding:8px 16px;
+    border:1px solid rgba(198,161,91,.45);
+    background:rgba(0,0,0,.2);
+    font-size:11px;letter-spacing:.2em;color:#EAD9B4;
+  }
+  .hero-badge::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold)}
   .hero-meta{
     display:flex;flex-wrap:wrap;gap:8px 22px;
-    margin-top:38px;font-size:12px;letter-spacing:.2em;
+    margin-top:22px;font-size:12px;letter-spacing:.2em;
     color:rgba(245,240,230,.62);
   }
   .hero-meta span{display:flex;align-items:center;gap:8px}
   .hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold)}
   .hero-cta{
     display:inline-flex;align-items:center;gap:14px;
-    margin-top:46px;padding:15px 34px;
+    margin-top:40px;padding:15px 34px;
     border:1px solid rgba(198,161,91,.65);
     color:#EAD9B4;text-decoration:none;
     font-size:13px;letter-spacing:.32em;
@@ -146,6 +154,11 @@
   .hero-cta span{transition:transform .35s ease}
   .hero-cta:hover{background:var(--gold);border-color:var(--gold);color:#2a130f}
   .hero-cta:hover span{transform:translateX(6px)}
+  .hero-sound{
+    margin-top:20px;font-size:11px;letter-spacing:.2em;
+    color:rgba(232,217,185,.55);
+  }
+  .hero-sound b{color:var(--gold);font-weight:400}
   .hero-seal{
     position:absolute;right:6%;top:50%;transform:translateY(-50%);
     z-index:2;writing-mode:vertical-rl;
@@ -218,9 +231,22 @@
     font-variant-numeric:tabular-nums;letter-spacing:.02em;
   }
   .stat b small{font-size:12px;font-weight:400;color:var(--muted);letter-spacing:.08em;margin-left:4px}
-  .stat span{
+  .stat > span{
     display:block;margin-top:8px;font-size:12px;letter-spacing:.16em;color:var(--muted);
   }
+  .growth{
+    grid-column:1 / -1;background:var(--paper);
+    padding:20px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;
+    font-size:12px;letter-spacing:.14em;color:var(--muted);
+  }
+  .growth b{font-family:var(--font-serif);color:var(--red);font-size:18px;font-weight:700;margin:0 6px}
+  .growth .arrow{width:40px;height:1px;background:var(--gold);margin:0 16px;position:relative}
+  .growth .arrow::after{
+    content:"";position:absolute;right:-1px;top:-3.5px;
+    border-left:6px solid var(--gold);
+    border-top:4px solid transparent;border-bottom:4px solid transparent;
+  }
+  .growth .tag{font-family:var(--font-serif);color:#2b2620;letter-spacing:.18em;margin-right:12px}
 
   /* ---------- 红色记忆 ---------- */
   .memory{
@@ -238,13 +264,13 @@
   .memory .sec-no{color:var(--gold);border-color:rgba(198,161,91,.5)}
   .memory .sec-kicker{color:rgba(245,240,230,.5)}
   .memory .sec-head h2{color:#FAF5E9}
-  .memory-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;position:relative;z-index:1}
+  .memory-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
   .memory h3{
     font-family:var(--font-serif);font-size:clamp(22px,2.4vw,28px);
     letter-spacing:.12em;font-weight:600;color:#F4E8D0;margin-bottom:20px;
   }
   .memory p{color:rgba(245,240,230,.76);font-size:15px;line-height:2.05}
-  .memory-points{list-style:none;margin-top:32px;display:grid;gap:16px}
+  .memory-points{list-style:none;margin-top:30px;display:grid;gap:16px}
   .memory-points li{
     border-left:2px solid var(--gold);padding-left:18px;
   }
@@ -254,41 +280,59 @@
   }
   .memory-points span{font-size:12px;letter-spacing:.16em;color:rgba(245,240,230,.5)}
   .memory-quote{
-    margin-top:38px;padding:24px 26px;
+    margin-top:34px;padding:22px 24px;
     border:1px solid rgba(198,161,91,.3);
     background:rgba(0,0,0,.14);
     font-size:13.5px;line-height:2.05;color:rgba(245,240,230,.8);
-    position:relative;
   }
   .memory-quote strong{
     display:block;font-family:var(--font-serif);font-size:18px;letter-spacing:.12em;
     color:var(--gold);margin-bottom:8px;font-weight:600;
   }
-  .memory-figure{position:relative}
-  .memory-figure .frame{
-    position:relative;padding:14px;
-    border:1px solid rgba(198,161,91,.35);
+  .memory-photos{
+    display:grid;grid-template-columns:1fr 1fr;gap:14px;
   }
-  .memory-figure .frame::before{
-    content:"";position:absolute;inset:-14px 14px 14px -14px;
-    border:1px solid rgba(198,161,91,.18);pointer-events:none;
+  .memory-photos figure{
+    position:relative;border:1px solid rgba(198,161,91,.32);padding:8px;
+    background:rgba(0,0,0,.12);
   }
-  .media{
-    position:relative;overflow:hidden;
-    background:linear-gradient(135deg,#6a4a3d 0%,#3a2721 60%,#251a16 100%);
+  .memory-photos .media{aspect-ratio:1/1}
+  .memory-photos .media img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.22,1,.36,1)}
+  .memory-photos figure:hover .media img{transform:scale(1.05)}
+  .memory-photos figcaption{
+    margin-top:8px;font-size:11px;letter-spacing:.18em;color:rgba(245,240,230,.6);
+    display:flex;justify-content:space-between;gap:10px;
   }
-  .media img{width:100%;height:100%;object-fit:cover;display:block}
-  .memory-figure .media{aspect-ratio:4/3}
-  .memory-figure figcaption{
-    margin-top:14px;font-size:11px;letter-spacing:.24em;color:rgba(245,240,230,.45);
-    display:flex;justify-content:space-between;gap:16px;
+  .memory-photos figcaption span:last-child{color:rgba(198,161,91,.75)}
+  .memory-convert{
+    position:relative;z-index:1;
+    margin-top:60px;padding:34px 36px;
+    border:1px solid rgba(198,161,91,.32);
+    background:rgba(0,0,0,.18);
+    display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;
   }
+  .memory-convert h3{
+    font-family:var(--font-serif);font-size:20px;letter-spacing:.12em;
+    color:#F4E8D0;font-weight:600;margin-bottom:12px;
+  }
+  .memory-convert p{font-size:14px;line-height:2;color:rgba(245,240,230,.72)}
+  .convert-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+    background:rgba(198,161,91,.3);border:1px solid rgba(198,161,91,.3);
+  }
+  .convert-stat{background:rgba(30,10,8,.82);padding:20px 12px;text-align:center}
+  .convert-stat b{
+    display:block;font-family:var(--font-serif);font-size:26px;line-height:1.2;
+    color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums;
+  }
+  .convert-stat b small{font-size:11px;font-weight:400;margin-left:2px;color:rgba(198,161,91,.8)}
+  .convert-stat span{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;color:rgba(245,240,230,.55)}
 
   /* ---------- 荣誉 ---------- */
-  .honors-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .honors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .honor{
     background:var(--card);border:1px solid rgba(157,42,34,.14);
-    padding:32px 26px 30px;position:relative;
+    padding:30px 26px 28px;position:relative;
     transition:transform .4s ease,box-shadow .4s ease,border-color .4s ease;
   }
   .honor::before{
@@ -302,50 +346,97 @@
     font-family:var(--font-serif);font-size:19px;font-weight:600;
     letter-spacing:.1em;line-height:1.6;margin-top:12px;color:#2b2620;
   }
+  .honor-highlight{
+    margin-top:22px;
+    display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+    background:linear-gradient(135deg,#5E1613 0%,#2b0c0a 100%);
+    border:1px solid rgba(198,161,91,.45);
+    padding:28px 34px;color:#F4E8D0;
+    position:relative;overflow:hidden;
+  }
+  .honor-highlight::after{
+    content:"红色美丽村庄";
+    position:absolute;right:24px;bottom:-18px;
+    font-family:var(--font-serif);font-size:64px;letter-spacing:.1em;
+    color:rgba(245,240,230,.05);pointer-events:none;white-space:nowrap;
+  }
+  .honor-highlight .hl-left{position:relative;z-index:1}
+  .honor-highlight .hl-tag{
+    font-size:10px;letter-spacing:.34em;color:var(--gold);
+  }
+  .honor-highlight h3{
+    font-family:var(--font-serif);font-size:clamp(18px,2vw,23px);font-weight:600;
+    letter-spacing:.1em;margin-top:8px;color:#FAF5E9;
+  }
+  .honor-highlight .hl-right{
+    position:relative;z-index:1;font-size:12px;letter-spacing:.12em;
+    line-height:1.9;color:rgba(245,240,230,.6);max-width:360px;
+  }
 
   /* ---------- 振兴实践 ---------- */
   .practices{background:var(--paper-2)}
   .practices-intro{
-    max-width:760px;color:var(--muted);font-size:15px;line-height:2.05;margin-bottom:52px;
+    max-width:780px;color:var(--muted);font-size:15px;line-height:2.05;margin-bottom:52px;
   }
   .practices-intro em{font-style:normal;color:var(--red)}
   .practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
   .practice{
-    background:var(--card);padding:36px 34px;
-    display:grid;grid-template-columns:auto 1fr;gap:22px;
+    background:var(--card);padding:34px 32px;
+    display:grid;grid-template-columns:auto 1fr;gap:20px;
     border-bottom:1px solid rgba(198,161,91,.35);
     transition:transform .4s ease,box-shadow .4s ease;
   }
   .practice:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(62,15,12,.5)}
   .practice .num{
-    font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1;
+    font-family:var(--font-serif);font-weight:700;font-size:38px;line-height:1;
     color:rgba(157,42,34,.2);letter-spacing:.02em;
   }
   .practice h3{
-    font-family:var(--font-serif);font-size:20px;font-weight:600;letter-spacing:.08em;
-    margin-bottom:12px;color:#2b2620;
+    font-family:var(--font-serif);font-size:19px;font-weight:600;letter-spacing:.06em;
+    margin-bottom:12px;color:#2b2620;line-height:1.45;
   }
   .practice h3 small{
     display:block;margin-top:4px;font-family:var(--font-sans);
     font-size:11px;font-weight:400;letter-spacing:.28em;color:var(--gold);
   }
-  .practice p{font-size:14px;line-height:1.95;color:#5c5448}
+  .practice p{font-size:13.5px;line-height:1.95;color:#5c5448}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .fact{
+    display:flex;align-items:baseline;gap:6px;
+    padding:5px 10px;background:rgba(198,161,91,.13);
+    border-left:2px solid var(--gold);
+  }
+  .fact b{font-family:var(--font-serif);color:var(--red);font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+  .fact span{font-size:11px;color:var(--muted);letter-spacing:.08em}
   .practice.wide{grid-column:1 / -1}
 
   /* ---------- 影像 ---------- */
+  .gal-group{margin-bottom:58px}
+  .gal-group:last-child{margin-bottom:0}
+  .gal-title{
+    display:flex;align-items:center;gap:14px;margin-bottom:22px;
+    font-family:var(--font-serif);font-size:20px;letter-spacing:.14em;color:#2b2620;
+  }
+  .gal-title small{
+    font-family:var(--font-sans);font-weight:400;
+    font-size:10px;letter-spacing:.3em;color:var(--muted);
+  }
+  .gal-title::after{content:"";flex:1;height:1px;background:rgba(198,161,91,.4)}
   .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .gallery-grid.three{grid-template-columns:repeat(3,1fr);gap:20px}
   .shot{position:relative}
-  .shot .media{aspect-ratio:16/10;background:linear-gradient(135deg,#6a4a3d 0%,#3a2721 60%,#251a16 100%)}
-  .shot .media img{transition:transform 1s cubic-bezier(.22,1,.36,1)}
-  .shot:hover .media img{transform:scale(1.04)}
+  .shot .media{aspect-ratio:4/3;overflow:hidden;position:relative}
+  .shot .media img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.22,1,.36,1)}
+  .shot:hover .media img{transform:scale(1.05)}
   .shot figcaption{
     display:flex;justify-content:space-between;align-items:baseline;gap:18px;
-    margin-top:14px;
+    margin-top:12px;
   }
   .shot figcaption b{
-    font-family:var(--font-serif);font-weight:600;font-size:15px;letter-spacing:.12em;
+    font-family:var(--font-serif);font-weight:600;font-size:14px;letter-spacing:.1em;
   }
-  .shot figcaption span{font-size:11px;letter-spacing:.2em;color:var(--muted)}
+  .shot figcaption span{font-size:11px;letter-spacing:.18em;color:var(--muted);white-space:nowrap}
+  .media-fallback{position:absolute;inset:0;background:linear-gradient(135deg,#6a4a3d 0%,#3a2721 60%,#251a16 100%);z-index:-1}
 
   /* ---------- 页脚 ---------- */
   footer{
@@ -365,6 +456,8 @@
     display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     font-size:11px;letter-spacing:.14em;color:rgba(245,240,230,.35);
   }
+
+  /* ---------- 悬浮按钮 ---------- */
   .to-top{
     position:fixed;right:22px;bottom:22px;z-index:50;
     width:46px;height:46px;border-radius:50%;
@@ -378,24 +471,61 @@
   .to-top.show{opacity:1;visibility:visible;transform:none}
   .to-top:hover{background:var(--gold);color:#2a130f;border-color:var(--gold)}
 
+  .music-btn{
+    position:fixed;left:22px;bottom:22px;z-index:50;
+    display:flex;align-items:center;gap:10px;
+    padding:10px 18px 10px 14px;border-radius:999px;
+    border:1px solid rgba(198,161,91,.55);
+    background:rgba(62,15,12,.92);color:#F0E4CC;
+    font-size:12px;letter-spacing:.14em;cursor:pointer;
+    box-shadow:0 12px 30px -16px rgba(0,0,0,.7);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    transition:background .3s,transform .3s;
+  }
+  .music-btn:hover{background:var(--red);transform:translateY(-2px)}
+  .music-btn .bars{display:flex;align-items:flex-end;gap:2px;height:14px;width:16px}
+  .music-btn .bars i{
+    display:block;width:2px;height:30%;background:var(--gold);border-radius:1px;
+    transform-origin:bottom;
+  }
+  .music-btn.playing .bars i{animation:eq .9s ease-in-out infinite}
+  .music-btn.playing .bars i:nth-child(2){animation-delay:.15s}
+  .music-btn.playing .bars i:nth-child(3){animation-delay:.3s}
+  .music-btn.playing .bars i:nth-child(4){animation-delay:.45s}
+  @keyframes eq{0%,100%{height:25%}50%{height:100%}}
+  .music-btn .lbl{white-space:nowrap}
+  .music-btn:not(.playing)::after{
+    content:"";position:absolute;inset:-1px;border-radius:999px;
+    border:1px solid rgba(198,161,91,.5);
+    animation:ring 2.6s ease-out infinite;pointer-events:none;
+  }
+  @keyframes ring{
+    0%{transform:scale(1);opacity:.7}
+    70%,100%{transform:scale(1.28);opacity:0}
+  }
+
   /* ---------- 动效 ---------- */
   .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
   .reveal.in{opacity:1;transform:none}
   .stats .stat:nth-child(2){transition-delay:.06s}
   .honors-grid .honor:nth-child(2){transition-delay:.08s}
   .honors-grid .honor:nth-child(3){transition-delay:.16s}
-  .honors-grid .honor:nth-child(4){transition-delay:.24s}
+  .honors-grid .honor:nth-child(4){transition-delay:.22s}
+  .honors-grid .honor:nth-child(5){transition-delay:.28s}
   .practice-grid .practice:nth-child(2){transition-delay:.08s}
   .practice-grid .practice:nth-child(3){transition-delay:.14s}
   .practice-grid .practice:nth-child(4){transition-delay:.2s}
   .practice-grid .practice:nth-child(5){transition-delay:.26s}
+  .practice-grid .practice:nth-child(6){transition-delay:.32s}
 
   /* ---------- 响应式 ---------- */
   @media (max-width:1024px){
     .hero-seal{display:none}
     .overview-grid{grid-template-columns:1fr;gap:52px}
     .memory-grid{grid-template-columns:1fr;gap:48px}
+    .memory-convert{grid-template-columns:1fr;gap:28px}
     .honors-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery-grid.three{grid-template-columns:repeat(2,1fr)}
   }
   @media (max-width:780px){
     .nav-links{
@@ -414,19 +544,34 @@
     .section{padding:84px 0}
     .sec-head{gap:16px;margin-bottom:42px}
     .stats{grid-template-columns:repeat(2,1fr)}
-    .hero{padding-top:120px}
-    .hero-desc{font-size:13px;line-height:2.2}
+    .hero{padding:112px 0 120px}
+    .hero h1{margin:14px 0 10px}
+    .hero-desc{font-size:13px;line-height:2.2;margin-top:14px}
+    .hero-badge{margin-top:20px;font-size:10px;letter-spacing:.12em}
+    .hero-meta{margin-top:16px}
+    .hero-cta{margin-top:28px;padding:13px 28px}
+    .hero-sound{margin-top:14px}
+    .hero-scroll{display:none}
     .practice-grid{grid-template-columns:1fr}
     .practice.wide{grid-column:auto}
-    .gallery-grid{grid-template-columns:1fr}
+    .gallery-grid,.gallery-grid.three{grid-template-columns:1fr}
+    .memory-convert{padding:24px 20px}
+    .honor-highlight{padding:24px 22px}
     .footer-info{text-align:left}
     .footer-main{gap:34px}
+    .music-btn{left:14px;bottom:14px;padding:9px 14px 9px 11px;font-size:11px}
+    .to-top{right:14px;bottom:14px;width:42px;height:42px}
   }
   @media (max-width:480px){
     .honors-grid{grid-template-columns:1fr}
+    .memory-photos figcaption{flex-direction:column;gap:2px;letter-spacing:.1em;font-size:10.5px}
     .hero-meta{gap:6px 16px}
     .practice{padding:28px 24px}
     .memory-quote{padding:20px}
+    .convert-stats{grid-template-columns:1fr;gap:1px}
+    .convert-stat{display:flex;align-items:baseline;justify-content:center;gap:10px;padding:12px}
+    .convert-stat b{font-size:22px}
+    .convert-stat span{margin-top:0}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -475,12 +620,14 @@
       <h1>南岸村</h1>
       <p class="hero-sub">武水河畔的红色热土</p>
       <p class="hero-desc">湘南革命热土 · 临武革命摇篮<br>因水得名，向绿而生</p>
+      <p class="hero-badge">2025 年纳入中央财政扶持红色美丽村庄建设范围</p>
       <div class="hero-meta">
         <span>村域 4.78 平方公里</span>
         <span>8 个自然村</span>
         <span>651 户 · 2168 人</span>
       </div>
       <a class="hero-cta" href="#overview">走进南岸 <span>→</span></a>
+      <p class="hero-sound">♪ 点击左下角 <b>红色旋律</b> 开启配乐</p>
     </div>
 
     <div class="hero-seal" aria-hidden="true">
@@ -502,10 +649,11 @@
 
       <div class="overview-grid">
         <p class="lead reveal">
-          南岸村坐落于武水河汾市段南岸，因水得名，是一座<em>红色底蕴深厚、振兴动能强劲</em>的美丽乡村。
-          全村总面积 4.78 平方公里，辖 8 个自然村、16 个村民小组，共 651 户 2168 人。
-          2025 年村集体经济收入达 57.3 万元，先后获评省卫生村、市文明村、市基层治理创新典型、
-          县优秀基层党组织等多项荣誉。
+          南岸村地处武水之南，因水得名，辖 8 个自然村、16 个村民小组，共 651 户 2168 人。
+          2021 年以来，驻村帮扶工作队会同新一届支村“两委”，一张蓝图抓六年，推动南岸由
+          <em>软弱涣散、发展滞后</em> 迈向 <em>组织有力、产业有序、村庄有貌、治理有效、群众有心</em>。
+          先后创成湖南省卫生村、省新时代文明实践示范站、郴州市文明村、市基层治理创新典型、
+          市清廉乡村示范点，2025 年纳入中央财政扶持红色美丽村庄建设范围。
         </p>
 
         <div class="stats reveal">
@@ -530,8 +678,14 @@
             <span>全村人口</span>
           </div>
           <div class="stat">
-            <b><span data-count="57.3" data-decimals="1">57.3</span><small>万元</small></b>
-            <span>2025 年集体经济</span>
+            <b>近<span data-count="60">60</span><small>万元</small></b>
+            <span>2026 年集体经济</span>
+          </div>
+          <div class="growth">
+            <span class="tag">集体经济</span>
+            <span>2021 年</span><b>不足 2 万元</b>
+            <i class="arrow" aria-hidden="true"></i>
+            <span>2026 年</span><b>近 60 万元</b>
           </div>
         </div>
       </div>
@@ -553,15 +707,15 @@
         <div class="reveal">
           <h3>湘南革命热土 · 临武革命摇篮</h3>
           <p>
-            南岸村红色资源珍贵，下辖竹树脚自然村被誉为“湘南革命热土、临武革命摇篮”。
-            村内盘活三栋清末古建筑，建成 1500 平方米“一切工作到支部”专题展馆，
+            竹树脚自然村是“临蓝嘉”三县起义旧址、贺辉廷烈士故里、萧克将军革命活动地，
+            红色基因深厚。村内盘活三栋清末古建筑，建成 1500 平方米“一切工作到支部”专题展馆，
             系统展示地方红色革命史，是郴州市重要的党史教育和红色研学基地。
           </p>
 
           <ul class="memory-points">
-            <li><b>革命先驱贺辉廷故里</b><span>竹树脚自然村</span></li>
-            <li><b>临蓝嘉三县起义指挥部旧址</b><span>红色革命历史见证地</span></li>
-            <li><b>萧克上将战斗生活地</b><span>红军足迹留存于此</span></li>
+            <li><b>贺辉廷烈士故里</b><span>竹树脚自然村</span></li>
+            <li><b>“临蓝嘉”三县起义旧址</b><span>红色革命历史见证地</span></li>
+            <li><b>萧克将军革命活动地</b><span>红军足迹留存于此</span></li>
           </ul>
 
           <div class="memory-quote">
@@ -570,17 +724,50 @@
           </div>
         </div>
 
-        <figure class="memory-figure reveal">
-          <div class="frame">
-            <div class="media">
-              <img src="assets/img/bridge.jpg" alt="南岸村红色主题景观桥" loading="lazy" onerror="this.remove()">
-            </div>
+        <div class="memory-photos reveal">
+          <figure>
+            <div class="media"><img src="assets/img/museum-facade.jpg" alt="“一切工作到支部”专题展馆外观" loading="lazy"></div>
+            <figcaption><span>专题展馆</span><span>一切工作到支部</span></figcaption>
+          </figure>
+          <figure>
+            <div class="media"><img src="assets/img/museum-exhibit.jpg" alt="展馆内中国共产党支部简史展陈" loading="lazy"></div>
+            <figcaption><span>展陈内景</span><span>支部简史</span></figcaption>
+          </figure>
+          <figure>
+            <div class="media"><img src="assets/img/he-huiting.jpg" alt="贺辉廷在狱中雕塑场景《为了信仰》" loading="lazy" style="object-position:50% 35%"></div>
+            <figcaption><span>贺辉廷在狱中</span><span>为了信仰</span></figcaption>
+          </figure>
+          <figure>
+            <div class="media"><img src="assets/img/xiao-ke.jpg" alt="“我终于找到党了”萧克主题展室" loading="lazy"></div>
+            <figcaption><span>萧克展室</span><span>我终于找到党了</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="memory-convert reveal">
+        <div>
+          <h3>红色赋能 · 让红色流量变为发展动能</h3>
+          <p>
+            成立辉廷文化旅游公司，把红色教育、古建文化、乡村旅游融为一体，让红色资源市场化转化；
+            持续打磨竹树脚景点、贺家大院和“一切工作到支部”展馆，把零散遗存串点成线，
+            建成可看、可学、可感悟的现场教学点。旅游公路、古建修缮、旅游公厕、文化广场等
+            红色美丽村庄配套同步实施。
+          </p>
+        </div>
+        <div class="convert-stats">
+          <div class="convert-stat">
+            <b>12<small>万人次</small></b>
+            <span>三年多累计接待游客</span>
           </div>
-          <figcaption>
-            <span>红色主题景观桥</span>
-            <span>效果图</span>
-          </figcaption>
-        </figure>
+          <div class="convert-stat">
+            <b>近20<small>万元</small></b>
+            <span>累计营收</span>
+          </div>
+          <div class="convert-stat">
+            <b>千余<small>批次</small></b>
+            <span>接待参观学习</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -602,6 +789,10 @@
           <h3>湖南省卫生村</h3>
         </article>
         <article class="honor reveal">
+          <p class="level">省级</p>
+          <h3>省新时代文明实践示范站</h3>
+        </article>
+        <article class="honor reveal">
           <p class="level">市级</p>
           <h3>郴州市文明村</h3>
         </article>
@@ -610,9 +801,20 @@
           <h3>基层治理创新典型</h3>
         </article>
         <article class="honor reveal">
-          <p class="level">县级</p>
-          <h3>优秀基层党组织</h3>
+          <p class="level">市级</p>
+          <h3>清廉乡村示范点</h3>
         </article>
+      </div>
+
+      <div class="honor-highlight reveal">
+        <div class="hl-left">
+          <p class="hl-tag">2025 年 · 中央财政扶持</p>
+          <h3>纳入红色美丽村庄建设范围</h3>
+        </div>
+        <p class="hl-right">
+          经组织部门研究审核，南岸村纳入中央财政扶持推动红色村组织振兴建设红色美丽村庄范围，
+          红色资源保护传承与乡村振兴迎来新机遇。
+        </p>
       </div>
     </div>
   </section>
@@ -624,68 +826,121 @@
         <span class="sec-no">04</span>
         <div>
           <p class="sec-kicker">Revitalization</p>
-          <h2>振兴实践</h2>
+          <h2>六年答卷</h2>
         </div>
       </div>
 
       <p class="practices-intro reveal">
-        自 2021 年以来，县委驻村工作队与村“两委”一道，坚持<em>“党建引领、红色铸魂、绿色发展”</em>工作思路，
-        在乡村振兴实践中形成了“强基固本、精准施策、产业赋能、文化铸魂、服务升级”的鲜明亮点。
+        2021 年以来，驻村帮扶工作队会同新一届支村“两委”，直面组织薄弱、产业不足、面貌滞后等问题，
+        一张蓝图抓六年，坚持<em>党建引领、红色赋能、产业造血、基层善治、群众满意</em>，
+        走出了一条组织振兴牵引红色转化、带动全面振兴的路子。
       </p>
 
       <div class="practice-grid">
         <article class="practice reveal">
           <span class="num">01</span>
           <div>
-            <h3>强基固本 · 筑牢红色堡垒<small>组织建设</small></h3>
+            <h3>党建铸魂强根基<small>组织建设</small></h3>
             <p>
-              通过“传帮带”培养村级后备干部、发展党员，党支部实现从“软弱涣散”到市、县级先进党支部的蜕变；
-              推行“三长制”，党员和村民代表入户走访，累计解决村民反馈问题 200 余个。
+              落实“三个一”制度：村干部一周一学、党员一月一课、邻长一季一训；深化“一月一课一片一实践”，
+              开好屋场会；全面推行“片—组—邻”三长制，遴选邻长联系服务全村农户，激活基层治理“神经末梢”；
+              规范发展党员，培养后备干部进入班子。
             </p>
+            <div class="facts">
+              <span class="fact"><b>530<small>+</small></b><span>条 意见建议</span></span>
+              <span class="fact"><b>241</b><span>件 民生实事</span></span>
+              <span class="fact"><b>56</b><span>名 邻长</span></span>
+              <span class="fact"><b>6</b><span>人 发展党员</span></span>
+            </div>
           </div>
         </article>
 
         <article class="practice reveal">
           <span class="num">02</span>
           <div>
-            <h3>精准施策 · 筑牢振兴根基<small>民生帮扶</small></h3>
+            <h3>红色赋能破难题<small>红色转化</small></h3>
             <p>
-              常态化开展防返贫监测，为监测户、脱贫户制定“一户一策”；连续五年筹资 20 万元举办暑期留守儿童托管班，
-              惠及留守儿童 500 余名；村教育基金会奖励资助学子 225 人次。
+              持续打磨竹树脚景点、贺家大院和“一切工作到支部”展馆，把零散遗存串点成线，
+              建成可看、可学、可感悟的现场教学点；成立辉廷文化旅游公司，把红色教育、古建文化、
+              乡村旅游融为一体，实现保护红色、经营红色、受益群众的良性循环。
             </p>
+            <div class="facts">
+              <span class="fact"><b>12<small>万人次</small></b><span>三年多游客</span></span>
+              <span class="fact"><b>近20<small>万元</small></b><span>累计营收</span></span>
+              <span class="fact"><b>千余<small>批次</small></b><span>参观学习</span></span>
+            </div>
           </div>
         </article>
 
         <article class="practice reveal">
           <span class="num">03</span>
           <div>
-            <h3>产业赋能 · 激活发展动能<small>集体经济</small></h3>
+            <h3>产业造血拓门路<small>集体经济</small></h3>
             <p>
-              引进舜烨、福水等种植合作社，常态化为村民提供 300 多个就业岗位；建成 500 千瓦光伏发电项目，
-              推进高标准农田建设。村集体经济收入从 2020 年不足 2 万元攀升至 2025 年的 57.3 万元。
+              推进高标准农田建设，打造大井水片区 400 亩现代农业示范区，推广烟稻轮作；村集体领办土地合作社，
+              推动土地流转和规模经营；扶持家庭农场和乡村车间，带动临武鸭养殖等特色产业；
+              488 千瓦光伏电站稳定运营，成为可靠的“阳光存折”。
             </p>
+            <div class="facts">
+              <span class="fact"><b>400</b><span>亩 现代农业示范区</span></span>
+              <span class="fact"><b>200<small>+</small></b><span>个 常态化岗位</span></span>
+              <span class="fact"><b>488<small>千瓦</small></b><span>光伏电站</span></span>
+              <span class="fact"><b>2000<small>+元</small></b><span>人均月增收</span></span>
+            </div>
           </div>
         </article>
 
         <article class="practice reveal">
           <span class="num">04</span>
           <div>
-            <h3>文化铸魂 · 涵养文明乡风<small>文化阵地</small></h3>
+            <h3>精准兜底守底线<small>民生帮扶</small></h3>
             <p>
-              建成“一切工作到支部”红色展馆、湘赣红色法治风光带等文化阵地；修订《村规民约》推进移风易俗，
-              设立道德“红黑榜”，常态化开展志愿服务和“十佳”“最美”等评选活动。
+              建立早发现、早干预、早帮扶闭环机制，聚焦重点群体，动态掌握收入、就业、就学、就医情况；
+              逐户建立“一户一画像”台账，落实就业帮扶、交通补贴、“雨露计划”、慢病随访、医保宣传等措施；
+              同步做好种苗、指导、销售等暖心服务，守住了不发生规模性返贫的底线。
             </p>
+            <div class="facts">
+              <span class="fact"><b>17<small>户65人</small></b><span>监测帮扶</span></span>
+              <span class="fact"><b>61<small>人次</small></b><span>教育帮扶</span></span>
+              <span class="fact"><b>37<small>人次</small></b><span>健康帮扶</span></span>
+              <span class="fact"><b>11<small>户</small></b><span>危房改造</span></span>
+            </div>
           </div>
         </article>
 
-        <article class="practice wide reveal">
+        <article class="practice reveal">
           <span class="num">05</span>
           <div>
-            <h3>服务升级 · 绘就宜居画卷<small>人居环境</small></h3>
+            <h3>善治润村树新风<small>文明乡风</small></h3>
             <p>
-              推进党群服务中心“去柜化”和空间重构，将闲置村小改造为文化广场，实现办公区域最小化、服务空间最大化；
-              硬化通组路、产业路，拆除危旧房，新建“四小园”，实现村庄“路洁屋净灯亮”，持续提升村民幸福感。
+              坚持自治、法治、德治相结合，常态化排查化解纠纷，未发生刑事案件、涉毒案件、集体上访和安全生产事故；
+              修订村规民约，开展“最美南岸人”“文明家庭”“孝老爱亲”评选，涌现出“湖南好人”贺文权、
+              “郴州好人”尹文香、“湖南省最美家庭”刘玲英等先进典型；组建 5 支党员志愿服务队。
             </p>
+            <div class="facts">
+              <span class="fact"><b>67</b><span>起 调解纠纷</span></span>
+              <span class="fact"><b>276<small>人次</small></b><span>奖助学子</span></span>
+              <span class="fact"><b>500<small>+</small></b><span>名 惠及留守儿童</span></span>
+              <span class="fact"><b>5</b><span>支 党员志愿服务队</span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="practice reveal">
+          <span class="num">06</span>
+          <div>
+            <h3>建管并重提品质<small>宜居家园</small></h3>
+            <p>
+              建成村级活动中心，硬化维修村组道路，安装维修路灯，改造饮水管道，整修农田水利设施；
+              累计拆除危房、旱厕等 1 万余平方米，推进黑臭水体治理、生态菜园、小果园建设；
+              将闲置南岸小学提质改造为文化广场，实现“闲置村小”向“村民乐园”的转变。
+            </p>
+            <div class="facts">
+              <span class="fact"><b>11<small>公里</small></b><span>村组道路</span></span>
+              <span class="fact"><b>230<small>盏</small></b><span>路灯</span></span>
+              <span class="fact"><b>3600<small>米</small></b><span>饮水管道</span></span>
+              <span class="fact"><b>480<small>㎡</small></b><span>村级活动中心</span></span>
+            </div>
           </div>
         </article>
       </div>
@@ -703,26 +958,88 @@
         </div>
       </div>
 
-      <div class="gallery-grid">
-        <figure class="shot reveal">
-          <div class="media">
-            <img src="assets/img/hero.jpg" alt="南岸村鸟瞰，古民居与荷塘相映" loading="lazy" onerror="this.remove()">
-          </div>
-          <figcaption>
-            <b>古村新貌</b>
-            <span>武水河畔 · 鸟瞰</span>
-          </figcaption>
-        </figure>
+      <div class="gal-group reveal">
+        <h3 class="gal-title">南岸新貌 <small>VILLAGE VIEW</small></h3>
+        <div class="gallery-grid">
+          <figure class="shot">
+            <div class="media">
+              <img src="assets/img/hero.jpg" alt="南岸村鸟瞰，古民居与荷塘相映" loading="lazy">
+            </div>
+            <figcaption>
+              <b>古村新貌</b>
+              <span>武水河畔 · 鸟瞰</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media">
+              <img src="assets/img/bridge.jpg" alt="横跨武水河的红色主题景观桥" loading="lazy">
+            </div>
+            <figcaption>
+              <b>红色纽带</b>
+              <span>武水河 · 景观桥</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
 
-        <figure class="shot reveal">
-          <div class="media">
-            <img src="assets/img/bridge.jpg" alt="横跨武水河的红色主题景观桥" loading="lazy" onerror="this.remove()">
-          </div>
-          <figcaption>
-            <b>红色纽带</b>
-            <span>武水河 · 景观桥</span>
-          </figcaption>
-        </figure>
+      <div class="gal-group reveal">
+        <h3 class="gal-title">红色印记 <small>RED HERITAGE</small></h3>
+        <div class="gallery-grid three">
+          <figure class="shot">
+            <div class="media"><img src="assets/img/museum-facade.jpg" alt="“一切工作到支部”专题展馆外观" loading="lazy"></div>
+            <figcaption><b>专题展馆</b><span>一切工作到支部</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/museum-exhibit.jpg" alt="展馆内中国共产党支部简史展陈" loading="lazy"></div>
+            <figcaption><b>展陈内景</b><span>支部简史</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/he-huiting.jpg" alt="贺辉廷在狱中雕塑场景《为了信仰》" loading="lazy" style="object-position:50% 35%"></div>
+            <figcaption><b>贺辉廷在狱中</b><span>为了信仰</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/xiao-ke.jpg" alt="“我终于找到党了”萧克主题展室" loading="lazy"></div>
+            <figcaption><b>萧克展室</b><span>我终于找到党了</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/little-docent.jpg" alt="小小讲解员在临蓝嘉三县起义指挥部旧址石碑前" loading="lazy" style="object-position:50% 30%"></div>
+            <figcaption><b>小小讲解员</b><span>临蓝嘉三县起义旧址</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/docent.jpg" alt="讲解员在展馆为学生讲解红色历史" loading="lazy"></div>
+            <figcaption><b>展馆讲解</b><span>红色研学</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="gal-group reveal">
+        <h3 class="gal-title">驻村暖心 <small>WITH THE PEOPLE</small></h3>
+        <div class="gallery-grid three">
+          <figure class="shot">
+            <div class="media"><img src="assets/img/party-class.jpg" alt="驻村第一书记陈文发开展党课授课" loading="lazy"></div>
+            <figcaption><b>党课授课</b><span>以学增智</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/visit.jpg" alt="驻村工作队入户走访群众" loading="lazy"></div>
+            <figcaption><b>入户走访</b><span>与群众心连心</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/care-elder.jpg" alt="为村里老人送棉被" loading="lazy"></div>
+            <figcaption><b>送棉被</b><span>关爱老人</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/ducklings.jpg" alt="为困难群众发放临武鸭苗" loading="lazy"></div>
+            <figcaption><b>鸭苗发放</b><span>产业帮扶</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/summer-care.jpg" alt="暑期留守儿童托管班合影" loading="lazy"></div>
+            <figcaption><b>暑期托管班</b><span>关爱留守儿童</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="media"><img src="assets/img/honor-roll.jpg" alt="文明家庭、孝老爱亲好人评选表彰" loading="lazy"></div>
+            <figcaption><b>文明评选</b><span>孝老爱亲好人</span></figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -737,18 +1054,23 @@
       </div>
       <div class="footer-info">
         <b>南岸村村民委员会</b>
-        湖南省郴州市临武县汾市镇<br>
-        武水河汾市段南岸
+        湖南省郴州市临武县汾市镇 · 武水之南<br>
+        六年答卷 2021—2026
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 南岸村 · 本页内容依据《南岸村简介》整理</span>
+      <span>© 2026 南岸村 · 内容依据《南岸村简介》及《红土铸魂强根基 善治兴业暖民心》整理</span>
       <span>湘南革命热土 · 临武革命摇篮</span>
     </div>
   </div>
 </footer>
 
 <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<button class="music-btn" id="musicBtn" aria-pressed="false" aria-label="播放红色配乐" title="红色旋律">
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="lbl" id="musicLabel">红色旋律</span>
+</button>
+<audio id="bgm" loop preload="metadata" src="assets/audio/nanan-theme.mp3"></audio>
 
 <script>
 (function () {
@@ -756,6 +1078,9 @@
   var toTop = document.getElementById('toTop');
   var menuBtn = document.getElementById('menuBtn');
   var navLinks = document.getElementById('navLinks');
+  var bgm = document.getElementById('bgm');
+  var musicBtn = document.getElementById('musicBtn');
+  var musicLabel = document.getElementById('musicLabel');
 
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
@@ -779,6 +1104,28 @@
       nav.classList.remove('open');
       menuBtn.setAttribute('aria-expanded', 'false');
     }
+  });
+
+  // 红色配乐
+  function setMusicUI(playing) {
+    musicBtn.classList.toggle('playing', playing);
+    musicBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    musicLabel.textContent = playing ? '播放中 · 暂停' : '红色旋律';
+    musicBtn.setAttribute('aria-label', playing ? '暂停红色配乐' : '播放红色配乐');
+  }
+  musicBtn.addEventListener('click', function () {
+    if (bgm.paused) {
+      bgm.volume = 0.55;
+      bgm.play().then(function () { setMusicUI(true); }).catch(function () { setMusicUI(false); });
+    } else {
+      bgm.pause();
+      setMusicUI(false);
+    }
+  });
+  bgm.addEventListener('pause', function () { setMusicUI(false); });
+  bgm.addEventListener('play', function () { setMusicUI(true); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden && !bgm.paused) bgm.pause();
   });
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
